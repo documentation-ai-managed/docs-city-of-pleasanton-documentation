@@ -1,0 +1,102 @@
+---
+title: Welcome to the City of Pleasanton
+description: An overview of the City of Pleasanton municipal government, its mission, and the key services provided to residents.
+---
+
+## Overview
+
+The City of Pleasanton serves as your municipal government, dedicated to enhancing the quality of life for residents through efficient public services. You can access essential resources like job opportunities, library programs, concern reporting, activities guides, event calendars, contact details, and water management information. Our mission focuses on transparency, community engagement, and sustainable infrastructure to meet your needs.
+
+<Callout kind="info">
+Pleasanton's commitment includes providing safe drinking water, recycled water services, and timely updates on rates and fees to support infrastructure and regulations.
+</Callout>
+
+## Key Services
+
+Explore core offerings designed to support your daily life and community involvement.
+
+<Columns cols={3}>
+  <Card title="Job Opportunities" icon="briefcase" href="/docs/jobs">
+    Find current openings in public safety, administration, and parks. Apply online with your resume and cover letter.
+  </Card>
+  <Card title="Library Services" icon="book-open" href="/docs/library">
+    Access books, digital resources, events, and programs for all ages. Renew items or reserve study rooms easily.
+  </Card>
+  <Card title="Water Management" icon="droplets" href="/docs/water">
+    Monitor usage, report leaks, and stay informed on rates. Ensure high-quality water through our conservation efforts.
+  </Card>
+</Columns>
+
+<Columns cols={2}>
+  <Card title="Report Concerns" icon="alert-triangle" href="/docs/report">
+    Submit issues like potholes or noise complaints via our portal. Track status with your reference number.
+  </Card>
+  <Card title="Events & Activities" icon="calendar" href="/docs/events">
+    View the city calendar, register for classes, and download the activities guide for recreation options.
+  </Card>
+</Columns>
+
+## How to Access Resources
+
+Follow these steps to navigate our documentation and services effectively.
+
+<Steps>
+  <Step title="Browse Documentation" icon="search">
+    Use the sidebar navigation to find sections on jobs, library, water services, and more. Search for specific topics like `{water rates}`.
+  </Step>
+  <Step title="Report an Issue" icon="message-circle">
+    Visit the Report Concerns page and fill out the form with details such as location and description.
+  </Step>
+  <Step title="Contact Us" icon="phone">
+    Check contact information for departments. Use email templates or call during business hours.
+  </Step>
+</Steps>
+
+<Tabs>
+  <Tab title="Online Portal" icon="globe">
+    Access 24/7 via our website. Register for accounts to track requests and payments.
+
+    | Service       | Link Example                  |
+    |---------------|-------------------------------|
+    | Jobs          | `/jobs/apply`                 |
+    | Library       | `/library/catalog`            |
+    | Water Bill    | `/water/account`              |
+  </Tab>
+  <Tab title="In-Person" icon="map-pin">
+    Visit City Hall at 200 Old Bernal Ave. Bring ID for services like library cards or payments.
+  </Tab>
+  <Tab title="Phone Support" icon="phone">
+    Call (925) 931-5000 for assistance. Have your account number ready.
+  </Tab>
+</Tabs>
+
+<ExpandableGroup>
+  <Expandable title="Advanced Water Rate Details" default-open="false">
+    Proposed updates ensure funding for infrastructure. View current rates:
+
+    ```mermaid
+    graph TD
+        A[Resident Usage] --> B[Meter Reading]
+        B --> C[Monthly Billing]
+        C --> D[Rate Updates]
+        D --> E[Infrastructure Funding]
+    ```
+  </Expandable>
+  <Expandable title="Developer Resources">
+    Integrate city data with these examples:
+
+    <CodeGroup tabs="JavaScript,Python">
+      ```javascript
+      fetch('https://pleasantonca.gov/api/calendar')
+        .then(res => res.json())
+        .then(events => console.log(events));
+      ```
+      ```python
+      import requests
+      response = requests.get('https://pleasantonca.gov/api/calendar')
+      events = response.json()
+      print(events)
+      ```
+    </CodeGroup>
+  </Expandable>
+</ExpandableGroup>
